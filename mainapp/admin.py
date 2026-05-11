@@ -23,8 +23,3 @@ class SubTaskAdmin(admin.ModelAdmin):
     list_display = ("id", "title", "task", "status", "deadline", "created_at")
     list_filter = ("status", "task")
     search_fields = ("title", "description")
-
-
-from django.contrib import admin
-
-# Register your models here.
